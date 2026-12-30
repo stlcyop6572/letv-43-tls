@@ -1,0 +1,16 @@
+# 系统文件与成品，禁止入库
+core.jar
+core.jar.bak
+core_*.jar
+*.apk
+*.dex
+
+# 构建产物
+out/
+build/
+*.class
+
+# 本地
+.env
+.DS_Store
+Thumbs.db
